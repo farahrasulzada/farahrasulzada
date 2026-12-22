@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**farahrasulzada/farahrasulzada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Farah!
 
-Here are some ideas to get you started:
+Data Science @ University of California, Berkeley
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building data-driven solutions at the intersection of machine learning, data engineering, finance, and healthcare.
+
+### Technical Skills
+
+- Languages: Python, SQL, Java
+- Data Science: Pandas, NumPy, Statistical Analysis
+- Interests: Machine Learning, Predictive Analytics, Data Engineering
+
+### Currently Working On
+
+- SignalTrace — Financial Intelligence & NLP
+- OncoLens — Explainable Healthcare AI
+- UrbanAtmos — Geospatial Environmental Analytics
+
+### Education
+
+University of California, Berkeley
+B.A. in Data Science | Class of 2029
+
+### Connect with Me
+
+Email: farah_rasulzada@berkeley.edu
